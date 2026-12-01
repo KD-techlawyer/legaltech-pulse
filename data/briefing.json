@@ -1,22 +1,94 @@
 {
-  "date": "Monday, 30 November 2026",
+  "date": "Tuesday, 1 December 2026",
   "articles": [
     {
-      "title": "Keeping Agentic Legal Workflows Compliant at Scale \u2013 with David Wong of Thomson Reuters",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ER2hYNUhOdXo1YkE0VlVEeUM0WVdBUjlzLWR0RGFyamJOYmttOW1nbTFkQW5TM0xoLXJxMGhiR1BnRUx6RVVRT2xPeVVESEZCT29tckYyMklpcDBRUXliUkVGYkpUNjhjOFdobFJMUUZkWUJ1WmtmaA?oc=5",
-      "source": "Emerj Artificial Intelligence Research",
-      "published": "30 Nov 2026",
-      "summary": "Keeping Agentic Legal Workflows Compliant at Scale \u2013 with David Wong of Thomson Reuters&nbsp;&nbsp;Emerj Artificial Intelligence Research",
+      "title": "Paxton Now Available in Harvey\u2019s Connector Library",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObHpLdDdHMGp1THJMZU9XRlpibkk1dVN2NGZRNE5ORWc3clkyWU9OWDhTa2dnekxkWHVfM3JON0RhNFk2VVhTM292R2hiVnY5Z2tIZDdOWFVIWGxNblluXzN6TXh0bVBad2hqQnVjR0RuVUhBUExUS3VVbVkzZGxKc3M1LTBralFGdVZ3NzhUZw?oc=5",
+      "source": "LawSites",
+      "published": "1 Dec 2026",
+      "summary": "Paxton Now Available in Harvey\u2019s Connector Library&nbsp;&nbsp;LawSites",
+      "tags": [
+        "Global AI Tool"
+      ]
+    },
+    {
+      "title": "US judge bars lawyers from using AI in her courtroom",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOWlyZlhELXEyS2NFVXRVbXFueTQwOE5KZ2pKWUtSblNqUmhwRTB1Wlh2aFZhNWNhNmZKbW4wcEFEM2JsUzhzM2xuemdxa0FJUGNoSGFucEgycXlnOVFZV3Y0TTU5NkZ5akU1UFJUSnF0N3pOeW9IaXVEZ2RLLXAzTENpX3NTd1E3TVhmMWxzMlo5SE54emw3dkd6UVZXUXpPem16TkVPZC1vUnlPbWt3RF9sTUZ3c1dUeTAwdmxMWXVld9IBxwFBVV95cUxQRmRpV3hNVDM2Sno4dUxXZ3kxQXBiTkhBWkNZQ0ZMN0JwMHhhMTNma3R6OXctb185UERYVGc3RGpGSlVqdnpFLUhTRXZ4enUwLWxtVFFDUjZsVTJLRFVBZEpzSEFqdDQzdjdZOWV3NVRWRFo4TDB6Qkh5SzFPWm5wX1dFbEFqdlBZMTFQTjRWdUZHckVPMlJ6MDhaRDM1Rk45ODZkZXFXanRuQ1JHQXJKLWd1b0NuRU1scmRtTkdZWnQxaHRCa1lF?oc=5",
+      "source": "ETLegalWorld.com",
+      "published": "1 Dec 2026",
+      "summary": "US judge bars lawyers from using AI in her courtroom&nbsp;&nbsp;ETLegalWorld.com",
       "tags": [
         "AI Trend"
       ]
     },
     {
-      "title": "Sarvam AI model could cost up to $200 million to build",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMFZZeHYxQXhHR1YwZ1pkdHhYUnB6cjZTMkFOWEtwdmpJa3dvT0dKV0NyZUkycjNtQXJ5UlVrTmNrb1ZIT3Faa0xXUkd2N0ZEQlpEUlZfZTF2cWxyRXQ4UGpwUWg1c0RoMXBKRldzdEJvMlEzOURjLThadXN2bGJ0WjMtSHZYMVJkanRIaQ?oc=5",
-      "source": "YourStory.com",
+      "title": "Harvey builds S\u00e3o Paulo team to serve Brazilian legal clients",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdElIaUFub19pUWRUWlF0QWVlbGJtVFczNEFPeWpyeFJwdlFSUmRUR1RueEtDTC1fRmF5NHJjNDhpU3pIRnFrZXhSNGIzSUZzYmpRNzE3dHRLNGtab2M5RjlFbWJCdE9KUkx4ZUpka24zb2EzemxQemtkVmxfVHNMVHRCM1JLR2dncXkzYjFtMXhGZi1WTTNrX3d3bw?oc=5",
+      "source": "Dealroom",
+      "published": "1 Dec 2026",
+      "summary": "Harvey builds S\u00e3o Paulo team to serve Brazilian legal clients&nbsp;&nbsp;Dealroom",
+      "tags": [
+        "Global AI Tool"
+      ]
+    },
+    {
+      "title": "Expert Take: Buying AI is the easy part. Putting it to work in a law firm is not.",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNC1JS0VOU2s4ZllEZERBWjJJb0dTWDFWMG5ydmd1UjdyMjJfd1c4UmhTcXd6bzlBRm5tMDd4X2RFcXNmRzNyWEk2bGVIYUxraTA3c3VMY1NtUTEyZGRBeTVWU3FId0trRjluMTN4YTRiVmxJM251QVg5SWx3aUhjbzhrS3ZYamFCd0tudlhSVkRxbENRdzlwOHVYMzBwd3VTTTdIUVpsNTZjcExHNDUyOTJfcTdpZ0hzN2h0YU0yN3h2Wkw1UlNQV3Y0ckVvTUxSSUF2MUJGSFdqc3dNVkIxcEliRkvSAeQBQVVfeXFMTzQtSUtFTlNrOGZZRGREQVoySW9HU1gxVjBucnZndVI3cjIyX3dXOFJoU3F3em85QUZubTA3eF9kRXFzZkczclhJNmxlSGFMa2kwN3N1TGNTbVExMmRkQXk1VlNxSHdLa0Y5bjEzeGE0YlZsSTNudUFYOUlsd2lIY284a0t2WGphQndLbnZYUlZEcWxDUXc5cDh1WDMwcHd1U003SFFabDU2Y3BMRzQ1MjkyX3E3aWdIczdodGFNMjd4dlpMNVJTUFd2NHJFb01MUklBdjFCRkhXanN3TVZCMXBJYkZL?oc=5",
+      "source": "ET LegalWorld",
+      "published": "1 Dec 2026",
+      "summary": "Expert Take: Buying AI is the easy part. Putting it to work in a law firm is not.&nbsp;&nbsp;ET LegalWorld",
+      "tags": [
+        "AI Trend"
+      ]
+    },
+    {
+      "title": "OpenAI Beats Anthropic\u2019s Claude Fable 5.2 on Legal Tasks at 14x Lower Cost, per SemiAnalysis. Google Leads the Field",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMlJwcW9UWTQtUzM5ZkhRVmM4T0labjdLaTduZ3BacThkZ1FIRGdNNEJfbnpIM2lIZTlfUWRsR3V2YldiS05QWGtfZzRXdFhVRWttel8tVnBCNlhrYUUtckIzNnJUTGlTd0xOTnNUQjQyTmhHYTJLRlhxOFZFMDlMZ3ZKMkZfbXo0TnNUZ1hJU21HcDEzbFdtS3FQc01SOFdNR2YteGFyQmRRQ1d6b2NmckRjRTdnVmNuWW1JckpIVkNwNG5TMXBWcms3dW55UzVKLWgtOUlPQ1RXS1M2N25BMWpzemdaUUE?oc=5",
+      "source": "TIKR.com",
+      "published": "1 Dec 2026",
+      "summary": "OpenAI Beats Anthropic\u2019s Claude Fable 5.2 on Legal Tasks at 14x Lower Cost, per SemiAnalysis. Google Leads the Field&nbsp;&nbsp;TIKR.com",
+      "tags": [
+        "Global AI Tool"
+      ]
+    },
+    {
+      "title": "Legora Hires Regional Marketing Lead, Opens Madrid Office",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOU0RydVV5Vk1WUGw3TVhzUVlwOWhOOF9TM0ZHbWRZMFpVTXZTTGtwMWdmeXctVHNWVkVXUmZkNkJ3UlgtYW1oRWpqWlFKNzVaRkVnWHhHa3NYdkJ6VWVKWDdpbXFqOWs5WGtkaGE3OWNmV1I1RjI5V0hITkRWM3dTbnAyV3Z6RnpWdGR2QTdMek50TWdZcTYzUFZlbFDSAV5BVV95cUxQRXZhV0hTZ1d2MHRaSVZJY3U1R0lOUVBTb0wyQWMwTHNMalFwaTVETTI3VlpQVDc0V0ttVWExcEtnZkMtYlpVYzljdV93S21zUmRPTlRUaVJVSmN3SXZ3?oc=5",
+      "source": "Law360",
       "published": "30 Nov 2026",
-      "summary": "Sarvam AI model could cost up to $200 million to build&nbsp;&nbsp;YourStory.com",
+      "summary": "Legora Hires Regional Marketing Lead, Opens Madrid Office&nbsp;&nbsp;Law360",
+      "tags": [
+        "Global AI Tool"
+      ]
+    }
+  ],
+  "archive": [
+    {
+      "title": "Claude AI Aces Penn Law Exams, Outperforming Top Students",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSGVkZFRVRXltYjB5ZFhIenJ3Q1BZc3hhaDV1MGFULWNOS1phd0FpSnBEOU1wQlBYTzZZemtkR2VNd0VGamo4WVNIVjVHRkdfd2tLSFJLRnBsa0N2N1FfbUg3cVd0MlRRZzhqYTZua2ZiSVRrYzhUMVlUSFZKRXhoN1J3algzTU9mb3ZFamJCRDczU0t5cFRLTnE1R2xmQQ?oc=5",
+      "source": "TaxProf Blog",
+      "published": "29 Nov 2026",
+      "summary": "Claude AI Aces Penn Law Exams, Outperforming Top Students&nbsp;&nbsp;TaxProf Blog",
+      "tags": [
+        "AI Trend"
+      ]
+    },
+    {
+      "title": "Sarvam AI news",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBoY1BDTDhDd3ZIb0lSd0kwN0xnUnlFaDBoTnpxd2drT01BX2pJdUhjY0tVQVlWdUIwM0xXVzB3UWtQUGFnek1wcElR?oc=5",
+      "source": "MLQ.ai",
+      "published": "29 Nov 2026",
+      "summary": "Sarvam AI news&nbsp;&nbsp;MLQ.ai",
+      "tags": [
+        "India Startup"
+      ]
+    },
+    {
+      "title": "Sarvam AI's tn-parameter model may cost up to $200 million",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPR0hfMzd1SWpJQVlpSGZPc2xhV2tjNFFZNzZ6SFVuaXZET2pDbU5kQUJKREExNXhFOE1QOTVabWo3N0VuckN6a0RXenNwamZQcEhYZzBfbC1FLW80RU05UXJiSkVIaVNXZUhsN01ZSEZRTERuVVlyUkpJcWhycDdtalRtSmoxVlkwQU9ud2trY2FEemZ3RTdDdTI0LXNZTnQzdlJLbEZKcDZHSWI4SENkN0JGQkY3WDNYbndCYnp6WXZFTHNXRmFnRnlHYm1yX2djSTZyTVEyQWY0UdIB3wFBVV95cUxNOEpuS1lUNXV1RnhDXzRvamRheUh3S29xTW1xakh6Wk5hTENXLURjNWxVblNYZWtQTGxrVlFUYVpINTFSazQ5UnBoRVg1OXg3WjlKTU9FZ3pSSU5TVFlUVV90YWRnRm9qVVFydnVRaHNWSnQtcW5KYTh5eTFzNnRiMThzQThhdDNIRms0WE1aVmpRQ2RZTkVMTnVteTRoekxQWTdDcjdmNzloMmFoZkdHWnY5U2NKc2hvZGVWLTFnOUxXeklSd19xSFdaTGxuRkx5bElIYWxxZGlhRVhZWldN?oc=5",
+      "source": "The Times of India",
+      "published": "29 Nov 2026",
+      "summary": "Sarvam AI's tn-parameter model may cost up to $200 million&nbsp;&nbsp;The Times of India",
       "tags": [
         "India Startup"
       ]
@@ -32,37 +104,25 @@
       ]
     },
     {
-      "title": "Sarvam AI's tn-parameter model may cost up to $200 million",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPR0hfMzd1SWpJQVlpSGZPc2xhV2tjNFFZNzZ6SFVuaXZET2pDbU5kQUJKREExNXhFOE1QOTVabWo3N0VuckN6a0RXenNwamZQcEhYZzBfbC1FLW80RU05UXJiSkVIaVNXZUhsN01ZSEZRTERuVVlyUkpJcWhycDdtalRtSmoxVlkwQU9ud2trY2FEemZ3RTdDdTI0LXNZTnQzdlJLbEZKcDZHSWI4SENkN0JGQkY3WDNYbndCYnp6WXZFTHNXRmFnRnlHYm1yX2djSTZyTVEyQWY0UdIB3wFBVV95cUxNOEpuS1lUNXV1RnhDXzRvamRheUh3S29xTW1xakh6Wk5hTENXLURjNWxVblNYZWtQTGxrVlFUYVpINTFSazQ5UnBoRVg1OXg3WjlKTU9FZ3pSSU5TVFlUVV90YWRnRm9qVVFydnVRaHNWSnQtcW5KYTh5eTFzNnRiMThzQThhdDNIRms0WE1aVmpRQ2RZTkVMTnVteTRoekxQWTdDcjdmNzloMmFoZkdHWnY5U2NKc2hvZGVWLTFnOUxXeklSd19xSFdaTGxuRkx5bElIYWxxZGlhRVhZWldN?oc=5",
-      "source": "The Times of India",
-      "published": "29 Nov 2026",
-      "summary": "Sarvam AI's tn-parameter model may cost up to $200 million&nbsp;&nbsp;The Times of India",
+      "title": "Sarvam AI model could cost up to $200 million to build",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMFZZeHYxQXhHR1YwZ1pkdHhYUnB6cjZTMkFOWEtwdmpJa3dvT0dKV0NyZUkycjNtQXJ5UlVrTmNrb1ZIT3Faa0xXUkd2N0ZEQlpEUlZfZTF2cWxyRXQ4UGpwUWg1c0RoMXBKRldzdEJvMlEzOURjLThadXN2bGJ0WjMtSHZYMVJkanRIaQ?oc=5",
+      "source": "YourStory.com",
+      "published": "30 Nov 2026",
+      "summary": "Sarvam AI model could cost up to $200 million to build&nbsp;&nbsp;YourStory.com",
       "tags": [
         "India Startup"
       ]
     },
     {
-      "title": "Sarvam AI news",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBoY1BDTDhDd3ZIb0lSd0kwN0xnUnlFaDBoTnpxd2drT01BX2pJdUhjY0tVQVlWdUIwM0xXVzB3UWtQUGFnek1wcElR?oc=5",
-      "source": "MLQ.ai",
-      "published": "29 Nov 2026",
-      "summary": "Sarvam AI news&nbsp;&nbsp;MLQ.ai",
-      "tags": [
-        "India Startup"
-      ]
-    },
-    {
-      "title": "Claude AI Aces Penn Law Exams, Outperforming Top Students",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSGVkZFRVRXltYjB5ZFhIenJ3Q1BZc3hhaDV1MGFULWNOS1phd0FpSnBEOU1wQlBYTzZZemtkR2VNd0VGamo4WVNIVjVHRkdfd2tLSFJLRnBsa0N2N1FfbUg3cVd0MlRRZzhqYTZua2ZiSVRrYzhUMVlUSFZKRXhoN1J3algzTU9mb3ZFamJCRDczU0t5cFRLTnE1R2xmQQ?oc=5",
-      "source": "TaxProf Blog",
-      "published": "29 Nov 2026",
-      "summary": "Claude AI Aces Penn Law Exams, Outperforming Top Students&nbsp;&nbsp;TaxProf Blog",
+      "title": "Keeping Agentic Legal Workflows Compliant at Scale \u2013 with David Wong of Thomson Reuters",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ER2hYNUhOdXo1YkE0VlVEeUM0WVdBUjlzLWR0RGFyamJOYmttOW1nbTFkQW5TM0xoLXJxMGhiR1BnRUx6RVVRT2xPeVVESEZCT29tckYyMklpcDBRUXliUkVGYkpUNjhjOFdobFJMUUZkWUJ1WmtmaA?oc=5",
+      "source": "Emerj Artificial Intelligence Research",
+      "published": "30 Nov 2026",
+      "summary": "Keeping Agentic Legal Workflows Compliant at Scale \u2013 with David Wong of Thomson Reuters&nbsp;&nbsp;Emerj Artificial Intelligence Research",
       "tags": [
         "AI Trend"
       ]
-    }
-  ],
-  "archive": [
+    },
     {
       "title": "Sarvam AI seeks to build capabilities across both frontier model development and AI inference",
       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZHlqdEs0RU5QbUFaaVNpc3dQVi13TURLR3JLTVdBaVByWW1HQ0huWUNkS0xwbEtfV0FxaXRfVThZVFRFQURFVlkxQUp0TGVMTTRQbGJsaXZGVmtDQXktUF96N3A0dlF4RjRPMGl6blFOWTRQd3VkdEN1bzNZVHZ3c3d1cF9zTnlFc2F6RkNYN1hKRGlYdzVHQlBMUzFNUnNqNXlEWm9wUDJlejBycnBwNllNNmhaRWN2akY3X29IQXdYMzJLVEd3V2o1M1hMOTExdl9ZRjItamhKQnhtcElWOEN2cVdDZXZiWnJfWUhocmdld9IB-AFBVV95cUxQX2p6NXZ6eUo2UUJZYVNnbGNwcXg4TFJlU09BTkFZZnM1eTNjS0M3aHNRdjY0czVkUzVteHU3VURPX1Vpd3VoVDQ3T1lodU9lUDV2ek5HRjI2bTN1NGJSRGpaRUdMODU3WXU3Q3hTTFlDbW9wMTkzQXQwN3ljcFVkUVZESFNVNFJjX3FYbWwxX3FFNTRRd0VMSkpSTHBqck5nWVhpVVMwR2txdWZRQVpuZWktVnBGaXFlOUd5ci1reVJ5dXM3MUFJQXNmX2JQQV8xeVNiMkc2SUQtTXByMUlFZ25sdkFsV2stS3k2TlhCbXJqSzlKRWR3WQ?oc=5",
@@ -2014,68 +2074,6 @@
       "published": "29 Oct 2026",
       "summary": "Everlaw Introduces Everlaw Omni and Workflows, Bringing Agentic Intelligence and Review Automation to Complex Legal Work&nbsp;&nbsp;AiThority",
       "tags": [
-        "AI Trend"
-      ]
-    },
-    {
-      "title": "Sarvam and Ministry of Defence sign AI MoU",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5MZkVJM210Y2RGcHBveG8yR3VwSXBKLVQyWGVjLUZiU0NoRldTekVNQkJHeDEwUEJkRUNNdkNrY1I4MDlvSVFpMFNCRGxkOWgzSVlxWmZZMmxQakJRdkxtNXlnXzBsR1d0Rnc?oc=5",
-      "source": "Sarvam AI",
-      "published": "27 Oct 2026",
-      "summary": "Sarvam and Ministry of Defence sign AI MoU&nbsp;&nbsp;Sarvam AI",
-      "tags": [
-        "India Startup"
-      ]
-    },
-    {
-      "title": "More Than Just a Legal Vending Machine: Why Law Firms Must Codify Their Judgement in the AI era",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcnNtS3V6eG1QcjR2eE5zalZ2NmdYNWx5UWo3Z3BHT09WaUlxcHo0ejA2cFpOVDd5SlRVRlVaZndPQWo2MjlfQ3oyd2ZfVnZZdUhhVk5EZllFQjYtTjRCb3puSHdEUkJJazlLVVRUUTZyMkoyc19ZZml5YzhMWXpzb3hONjFxZFg0em1RbjNrZzJlazU1T3JsZThQU2tkY0FBdkZNaU9iMUl1VDlfRV9BQWp5LWVBRThiREl2RHZCdDg?oc=5",
-      "source": "Legal Reader",
-      "published": "27 Oct 2026",
-      "summary": "More Than Just a Legal Vending Machine: Why Law Firms Must Codify Their Judgement in the AI era&nbsp;&nbsp;Legal Reader",
-      "tags": [
-        "AI Trend"
-      ]
-    },
-    {
-      "title": "Latham & Watkins and Harvey Collaborate to Advance AI-Enabled Capabilities for Fund Formation",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQLTI1WWdGUDV5WDZQUTNzaUZXN3hqUG95alV4bW41NEo4RzJwaVNlWmt3T1lDc1hDWXpqNGRveFA2MTEzNFhWNTAzV1VMNWhYeENsd0VGYzZKaXgtc1dqcS1UcmdBZzdGWjB5bnFsWV9kdHNYcFFtMVVCZ1pfdEF0REhSWFBWNzRmd2tELUljeXJGVFlVYlVlMms4WGZGYTExRHptclJmaHZ1SktidGlMREFFeFlCd3owYWJub2JXTlZQV3lhUy1RU3hfZC1HdUxjUmFBMzlpRmVaRW1hOWRYTENR?oc=5",
-      "source": "PR Newswire",
-      "published": "27 Oct 2026",
-      "summary": "Latham & Watkins and Harvey Collaborate to Advance AI-Enabled Capabilities for Fund Formation&nbsp;&nbsp;PR Newswire",
-      "tags": [
-        "Global AI Tool",
-        "Global Firm"
-      ]
-    },
-    {
-      "title": "Anthropic Warns U.S. SEC Hacks Using Claude Could Cause Financial, Legal, Physical Damage",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNMTQ2dDFKMDJqOU80czVhci1Dbmw1NThjZ0ZPejhxQXp4NmptTzVnS09kRHNjZmx6TXl2QjBUVTFwbmY2cVdDSzd1X2FxbzlUNlp5ZEExbDY2akJXSDExMHZ1LU9fVHRPSkE1d0s5YnZrdHFZdjAtT0gzei1uSjgyNGJteEt2MURLVGdjTUpTMVp4WUI2SWVlcnZXakk3M3liTU9DRV9YN0liTjJlZ3B5WmZkcTVmWjM1NnhWZ2hSdUZabzVPODhWa2ZUa2ZYRG1YeUFWYnE4NWppcEo5elp6LWRPNWZXNHhBWnc?oc=5",
-      "source": "NewsCord",
-      "published": "27 Oct 2026",
-      "summary": "Anthropic Warns U.S. SEC Hacks Using Claude Could Cause Financial, Legal, Physical Damage&nbsp;&nbsp;NewsCord",
-      "tags": [
-        "Global AI Tool"
-      ]
-    },
-    {
-      "title": "Cognizant in talks to invest in Sarvam AI at $3.5-4 billion valuation: Report",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQNkpJXzkxV1UtM0dBZHBuYW96Zk1mLWNHbTE2a2VrQ2ZwXzZYZHVUVlA1X3UyVFQwTEZ1czRSWnpkUkxnOTYzSFEteXo5bVVlWTh2TE5vc1loTHAxaDYwTER6YkJuMnFzbHIwRjh6Y2NOdXZYT2c3TXJ5Ql9hTGtlY01neDhWNE1LTUJoS05UWDlFTGUyMUZNYVpNbFRmSHJmUFFQbm9TV3Z1aGhhQWRDcHhqcEVuOU5faUxfWnNjVkhGSjRJOVpkZF85UFhwNHNTeTVRbDktaGlCR2plUEtIdVZqUdIB6AFBVV95cUxNSmhhbWswWWhKdm8xdmZUaGVzclJWWENNRmdxZ1p1YUphd01scU9VbHE0anhOTGNaekFNM3BqYkEtS2hHS0lEWFZuUGFWbjFaOTJ2OVBuMnduWVVzakxuNGdZOUNHN0ZESHJUcW9fT2trTkNhb1Q2NkhTd1lpQWN2NmpPWEdUWXN4Q1dhb2NsR2tnczNzeEl4d2xmaVFHaWM1cVBpOWVHMUJ1U1hOdnhCQUMzVmRmNnVhQW1kWWl3eWhjN3lGSDFneEtMVTBfLVdKXzlOV2dsOTVrSkkxQnQwWDYxS2gydGdX?oc=5",
-      "source": "ET Enterprise AI",
-      "published": "28 Oct 2026",
-      "summary": "Cognizant in talks to invest in Sarvam AI at $3.5-4 billion valuation: Report&nbsp;&nbsp;ET Enterprise AI",
-      "tags": [
-        "India Startup"
-      ]
-    },
-    {
-      "title": "Ministry of Defence partners Sarvam AI for armed forces AI adoption",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQU2NlZE8yd044LVVtQXp5bHFXaUJfSWpWaTBIYlE2Uk8zZ2pMTmF0M2NYNzBSTmdGV3ZLVGRoR2FMcUdndUQ1Z0p0RG5tR1IzS0JqSG1sb2VQOWlJSV9PZDNBdzJQRlNyN0FkSThob0Z2eGZRVTZsbm5qcnpveWZWM0pyMDJCR3Z1WFR4NzN0T1NIazFQM1N3VVZVRURYRDk1VzRjMGs1LWRWOFd0b3RUZW1HSkF6d9IBtgFBVV95cUxQU2NlZE8yd044LVVtQXp5bHFXaUJfSWpWaTBIYlE2Uk8zZ2pMTmF0M2NYNzBSTmdGV3ZLVGRoR2FMcUdndUQ1Z0p0RG5tR1IzS0JqSG1sb2VQOWlJSV9PZDNBdzJQRlNyN0FkSThob0Z2eGZRVTZsbm5qcnpveWZWM0pyMDJCR3Z1WFR4NzN0T1NIazFQM1N3VVZVRURYRDk1VzRjMGs1LWRWOFd0b3RUZW1HSkF6dw?oc=5",
-      "source": "TechGig",
-      "published": "28 Oct 2026",
-      "summary": "Ministry of Defence partners Sarvam AI for armed forces AI adoption&nbsp;&nbsp;TechGig",
-      "tags": [
-        "India Startup",
         "AI Trend"
       ]
     }
