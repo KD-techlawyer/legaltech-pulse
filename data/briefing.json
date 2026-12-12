@@ -1,6 +1,46 @@
 {
-  "date": "Friday, 11 December 2026",
+  "date": "Saturday, 12 December 2026",
   "articles": [
+    {
+      "title": "Microsoft Asks Governments to Set Legal Limits on Advanced AI",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOS015dUxFbl9VUzVMZE9qSUtIU0VYLTNMQ3VNVkdIa09iM3hqQkhKTWxGZW9OakJYRFg4VlJQdDFDZDNzWnlZejBWUEVvUXV6T09Ldm5HVklycGRWcmxEb2dVUzNwdUxXeUtIejZJTGtxY2VDTjJRZmN1cXMwa0hrSWowYzlqOXdDUmdrYUtONFlNQQ?oc=5",
+      "source": "Briefs Finance",
+      "published": "12 Dec 2026",
+      "summary": "Microsoft Asks Governments to Set Legal Limits on Advanced AI&nbsp;&nbsp;Briefs Finance",
+      "tags": [
+        "AI Trend"
+      ]
+    },
+    {
+      "title": "Legal Beat: Elvis Presley Estate Sues Anthropic A.I.",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUzhmeFhxYk5nQ25mREdHbzk5cDgtNVBMVUEzWV9CcDRxVnU4NWpxcUk1eHFZbmEyeWFJMkIzcHlzZDg2YWVYMWRlMVg0cUVIRlV6OEcteWNYWE96QWYtcEdsOUoyTEd0QXZlT2E4THY1Wm1ZbVdqSnF6QzRPRzlGc0w5djVoZzBSR3hj?oc=5",
+      "source": "Music Connection Magazine",
+      "published": "12 Dec 2026",
+      "summary": "Legal Beat: Elvis Presley Estate Sues Anthropic A.I.&nbsp;&nbsp;Music Connection Magazine",
+      "tags": [
+        "Global AI Tool"
+      ]
+    },
+    {
+      "title": "5 Best Legal Workflow Automation Tools for 2027: My Picks",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RX3ctajdHV0djYW05d3BiVTBEM0FkVmhWMlFHeHdsOUk4bndnRnFnT2RXMzZOUS1Ic21wNjg4d1pOWENSRXJWMjFkRTBHS3YzLXk4ZV85cE9qRV9lVDlqY0NJOXFOeS1WcENNTNIBfEFVX3lxTE9Wa2FnTGVpMEVBOEc2RG85X1dPWVhXbkRYY3hEdDIwbjFRemVaeklQc3dOQ1VVR1lBdlpTUEhmQ2oweHdNbFRPQWctRmxhekUtWXd4ckJzcURnaVBMRFJVREltZmxRcGhobWlyYVNtUHpocXJYMFEyaWg4MW0?oc=5",
+      "source": "G2 Learn Hub",
+      "published": "11 Dec 2026",
+      "summary": "5 Best Legal Workflow Automation Tools for 2027: My Picks&nbsp;&nbsp;G2 Learn Hub",
+      "tags": [
+        "AI Trend"
+      ]
+    },
+    {
+      "title": "How To Find The Best AI Legal Tools",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5iaTVTQVIxVUxndXJnei1WSmd0alVuT0VtR2thNmIwNDJ5MV9Ybnp4SDNtbFBGeWZjbFdxVEEzT0VMYzVvYWVMU3VkNjhZcDBzbGdQaFM2N2lFWUxfQUZWenViUXNuZ2FCVHJMTWNvSVdqN3JSS093?oc=5",
+      "source": "Forbes",
+      "published": "11 Dec 2026",
+      "summary": "How To Find The Best AI Legal Tools&nbsp;&nbsp;Forbes",
+      "tags": [
+        "AI Trend"
+      ]
+    },
     {
       "title": "Legaltech Rundown: Legora Launches Pro Bono Program, Dubai Courts Develop AI Agents with Microsoft, and More",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOVm1OZFVVNzVyc0xOZUpsQmJzclgydDJ3cVRoLTUwdFBsM0JRQnoySnpqWFMyYU5QTFFPLTZTRUhXUVNQZmxpRy12aXVaOVNzakNuRTRMa1hzRzQ1YkZncDZFMWlITXZHYlM5YmNlU2xaSlIzRmctdDVITi12eHU1MExUTjNwam9ic1BCelZvMGQwakx6UEV0MlRDc0tDR3lPWXc2MjJ5Mi1GaXVhbjZONlR5WXB3TlpyUGp3VmNUbFFtRTNrOWRyZmxuMjNVMTBIdl9Ka3RJNXl2RU9lLTFtYWVLVTIwOE0?oc=5",
@@ -11,13 +51,15 @@
         "Global AI Tool",
         "AI Trend"
       ]
-    },
+    }
+  ],
+  "archive": [
     {
-      "title": "Fresh off a record-breaking year, Stockholm\u2019s Legora brings its legal AI to those who cannot afford it",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVmE3SVdYS09JczFiemZNamlfNUJEWnFLczAxNGt1a0FOZ0NNSGVWMEI2d2s3X2Y0X2NUX3VMU2dPZzJ5cUR4MXFBZDh5T25WWGNKNVVITnhyckFCYU12YzlKU05qUVhrY0piSmFabW5ETEdhRTVCM05vNXN0SUF6a1U5UTMzU2lnUnI1RFM5RktYR2JfWVcwQ1k2S1RGUVlnQkNTWFlrRFphVF93UTRqN2wxRnN1bDVveVJ5ejF0cGVyWWJYOVczRE5kSmtENER6TEtN?oc=5",
-      "source": "EU-Startups",
-      "published": "11 Dec 2026",
-      "summary": "Fresh off a record-breaking year, Stockholm\u2019s Legora brings its legal AI to those who cannot afford it&nbsp;&nbsp;EU-Startups",
+      "title": "Legora Offers Free AI To Legal Aid Groups Worldwide",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdVRkcnBneWk3Wi1SdjZjMUZuVHZUWTdNeEtzYW5KaE0wa1pscF9Cak83NkROOExFazVDWE9QWHpTMlJUQVA0ejQzOVdtbUxQZ1dkNXNzSEhmNHZaZFNKZWEtLWVvbXI3QnZFazdveUluRF85LWw0WVItZ3l5SUN1eUpPZW9EdFhJVGt1TUc4M2NQV1c2Z0JSZ1JfQXNOamRTeDk0TS1PU09EcGlk0gFeQVVfeXFMT0FQcFJRdHUyUnljVVJHUU9wRmlOTWZBWWlqbEJndTFmdm5rcnVKS2Raekw5a1FKTWl2ZXpkRV9aY2RmTlhjU0ZHMEh2YUNvNDNwbWNIUXYwcU9rM09rUQ?oc=5",
+      "source": "Law360",
+      "published": "10 Dec 2026",
+      "summary": "Legora Offers Free AI To Legal Aid Groups Worldwide&nbsp;&nbsp;Law360",
       "tags": [
         "Global AI Tool"
       ]
@@ -33,17 +75,15 @@
       ]
     },
     {
-      "title": "Legora Offers Free AI To Legal Aid Groups Worldwide",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdVRkcnBneWk3Wi1SdjZjMUZuVHZUWTdNeEtzYW5KaE0wa1pscF9Cak83NkROOExFazVDWE9QWHpTMlJUQVA0ejQzOVdtbUxQZ1dkNXNzSEhmNHZaZFNKZWEtLWVvbXI3QnZFazdveUluRF85LWw0WVItZ3l5SUN1eUpPZW9EdFhJVGt1TUc4M2NQV1c2Z0JSZ1JfQXNOamRTeDk0TS1PU09EcGlk0gFeQVVfeXFMT0FQcFJRdHUyUnljVVJHUU9wRmlOTWZBWWlqbEJndTFmdm5rcnVKS2Raekw5a1FKTWl2ZXpkRV9aY2RmTlhjU0ZHMEh2YUNvNDNwbWNIUXYwcU9rM09rUQ?oc=5",
-      "source": "Law360",
-      "published": "10 Dec 2026",
-      "summary": "Legora Offers Free AI To Legal Aid Groups Worldwide&nbsp;&nbsp;Law360",
+      "title": "Fresh off a record-breaking year, Stockholm\u2019s Legora brings its legal AI to those who cannot afford it",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVmE3SVdYS09JczFiemZNamlfNUJEWnFLczAxNGt1a0FOZ0NNSGVWMEI2d2s3X2Y0X2NUX3VMU2dPZzJ5cUR4MXFBZDh5T25WWGNKNVVITnhyckFCYU12YzlKU05qUVhrY0piSmFabW5ETEdhRTVCM05vNXN0SUF6a1U5UTMzU2lnUnI1RFM5RktYR2JfWVcwQ1k2S1RGUVlnQkNTWFlrRFphVF93UTRqN2wxRnN1bDVveVJ5ejF0cGVyWWJYOVczRE5kSmtENER6TEtN?oc=5",
+      "source": "EU-Startups",
+      "published": "11 Dec 2026",
+      "summary": "Fresh off a record-breaking year, Stockholm\u2019s Legora brings its legal AI to those who cannot afford it&nbsp;&nbsp;EU-Startups",
       "tags": [
         "Global AI Tool"
       ]
-    }
-  ],
-  "archive": [
+    },
     {
       "title": "Full-stack AI: Why the whole system matters",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1rRFlxRGdGRW5pdXVKUHA1aGNIVFhXRHc5Y0NRRUJ5QlhKdkNhQkRMeHNEaHlXenhFMDJkMkhZcXkwYllmUFc4MGlUQ00?oc=5",
@@ -1061,16 +1101,6 @@
       ]
     },
     {
-      "title": "Legal Beat: Elvis Presley Estate Sues Anthropic A.I.",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUzhmeFhxYk5nQ25mREdHbzk5cDgtNVBMVUEzWV9CcDRxVnU4NWpxcUk1eHFZbmEyeWFJMkIzcHlzZDg2YWVYMWRlMVg0cUVIRlV6OEcteWNYWE96QWYtcEdsOUoyTEd0QXZlT2E4THY1Wm1ZbVdqSnF6QzRPRzlGc0w5djVoZzBSR3hj?oc=5",
-      "source": "Music Connection Magazine",
-      "published": "20 Nov 2026",
-      "summary": "Legal Beat: Elvis Presley Estate Sues Anthropic A.I.&nbsp;&nbsp;Music Connection Magazine",
-      "tags": [
-        "Global AI Tool"
-      ]
-    },
-    {
       "title": "Sarvam AI's Token Factory offers Chinese AI models on Indian servers: What inference, open-weight models and the sovereignty debate mean for India's AI mission",
       "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQamlGX0NVdUxkc24yZXdXX0pUaHV5cDhPQndJeTdUQmVKaGhTSERxMFlLVjRETGd0OERjaGNSTzhNRXpoR2NnUDZMQUVMcjZtSVVDNmdNbmNqUWxHalY4SU0zMDlSY1BwUUhOTm1wSVZ3Zno1RUNMSW95QTRjSkVDOHBKb0ZjX0djVDIzZWI1NUt2SGNCQWtiXzMtSXBLWWFRWHRCT1kwbnlJQmNuLWNZcHNFUXlBSnkyYl9USUJKa21ERzNZc2FaTzJiZUowUWJsMFpvOFhJdXNmSGo3Xy1LLXhlX0tWWkI3dWhxSnhzN3loMVhwRWhrNGgzX19nNVBYZWw2cFJlRUw4MnJnb0JBZXdDT0RGcno0NUZOd2RUV2Rhby1SRlNPdXV2d1Nqdk5EUTl3VTE5N1ItSG94cEE?oc=5",
       "source": "Education Times",
@@ -2034,26 +2064,6 @@
       "summary": "Sarvam AI Releases Open-Weight Prism Decision Model&nbsp;&nbsp;Unite.AI",
       "tags": [
         "India Startup"
-      ]
-    },
-    {
-      "title": "Sorry Harvey! Solo Developer Takes Aim at Billion-Dollar Legal AI Software With Free, Open-Source Alternative",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQlVCc2VxUHJ0emhoc1FLUURHNTFRZk5STXc1SlZ6YVg2dU84Y2hsTlVISGd1SEhWcTBra3NFcDRZdHZhNlVHWHY1bVZycVQzbHZKZk9oLXhyVXlRV0ZCbmpEMjFJQVN0cVBUMG1wb1VITl9LWTE0ZW56Ui1rMFRoSU5UQV9SZ1Q4OHdveHB6NDhKQzBSMXRucERtSU5CUkpPTldvUGtBMWdtSmJ4VExMSk96S1BfRUU1S1VqdzZZMDVLMloxamVZSnVkOWNsR1BjQW5lUl9vNFdhbzJUd3MyLUJHMA?oc=5",
-      "source": "EIN News",
-      "published": "4 Nov 2026",
-      "summary": "Sorry Harvey! Solo Developer Takes Aim at Billion-Dollar Legal AI Software With Free, Open-Source Alternative&nbsp;&nbsp;EIN News",
-      "tags": [
-        "Global AI Tool"
-      ]
-    },
-    {
-      "title": "Docusign Named a Leader in the 2026-2027 IDC MarketScape for Worldwide Contract Life-Cycle Management Software for Corporate Legal",
-      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPQ3FQbk81NTFzTTFXelBKeG1wempQRDBJSDdtVnE2VFRETUpnSkpTeVZ6bk9leF9sYWNKQjUwR0pXdFJ6NDR2bVpSdG9HeFFOdHQzN0JPWlVEc2g1TUREbFdoVHpZQWtxQzlyMFFaelBmQUh2Y0ZnYXRNbC1ZaEx2VEd6V09naXUzbE9BTzYxRlpNN3lvc3pBbTJEQUl5THQ1MVVhT2dqdjQwU1dINmdEVVRmMmMyMEcyMUtLODlnNkk5OVpSN1BFU3Jnd05nbmNIbkVkbmpRR1d0QWQ0WjlKZjVsTTkxemVnR0g1TVIybHRpVFBkWXdLejJGbk90SEExcEQxWFZyNU9zNnFYaW02SXNRTUc?oc=5",
-      "source": "PR Newswire",
-      "published": "4 Nov 2026",
-      "summary": "Docusign Named a Leader in the 2026-2027 IDC MarketScape for Worldwide Contract Life-Cycle Management Software for Corporate Legal&nbsp;&nbsp;PR Newswire",
-      "tags": [
-        "AI Trend"
       ]
     }
   ]
