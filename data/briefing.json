@@ -1,62 +1,44 @@
 {
-  "date": "Friday, 18 December 2026",
+  "date": "Saturday, 19 December 2026",
   "articles": [
     {
-      "title": "AL Interview: Robert Mahari, Head of Claude for Legal",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVnRRWGs4LUtEYnZ4V21IUmdMOGF2VWhlU1RWM1Q3ZlluSVU5WGxORGdJeXJEdm0xektDNkNSUGo1YjV5SURTRk1YSzFSdG43UG5BQi1UMk5DQ2xZVGprR2tIb3ZrQlBiZXFlbWotc1p0SGFhbFNTRmJOZDQtcUtyYVRHMVhZS1VOZkR4NHowNGFEcmZxaFgyUTRhUzk?oc=5",
-      "source": "Artificial Lawyer",
-      "published": "17 Dec 2026",
-      "summary": "AL Interview: Robert Mahari, Head of Claude for Legal&nbsp;&nbsp;Artificial Lawyer",
+      "title": "Gentera",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE90Sm96dzhsUEtrUUIxS0N3dS1WVWJLRmV2SU9neDVjRHFVLVdvM1Rubmg4RTczUDRMb1FrRHNXTElna3U4X0V5SEJBWXVyU25r?oc=5",
+      "source": "Harvey",
+      "published": "19 Dec 2026",
+      "summary": "Gentera&nbsp;&nbsp;Harvey",
       "tags": [
         "Global AI Tool"
       ]
     },
     {
-      "title": "Legora Teams With Yulchon to Accelerate South Korea's Legal AI Push",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE95V2ZzTk9aTXpobzFfdi1HaWJ2QlZZZElBU0tTbElSWU4zZmVYbGJkcEF3WDRaWjZQOUlFQmRiWTBkNF9WMER1R1BNSUppTl94SWc?oc=5",
-      "source": "\ub9e4\uc77c\uacbd\uc81c",
-      "published": "17 Dec 2026",
-      "summary": "Legora Teams With Yulchon to Accelerate South Korea's Legal AI Push&nbsp;&nbsp;\ub9e4\uc77c\uacbd\uc81c",
+      "title": "Condor",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE00ZENXWUFpQzdkR2tzYTcxd0lrWEVGb2tXblQxQkZQRVBGLXFhNm1ib0lDLWI4RjYzSTFqWUw0QlFZSGVpUXhlc3ZfLVo0MGM?oc=5",
+      "source": "Harvey",
+      "published": "19 Dec 2026",
+      "summary": "Condor&nbsp;&nbsp;Harvey",
       "tags": [
         "Global AI Tool"
       ]
     },
     {
-      "title": "Yulchon adopts legal AI platforms Legora and Harvey",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTlpLR21WSkZBYWkxY2UybGxmMlF1RENkYXcyUlhPZlJhSHdpejZiRGt6YkVzcm5kRXM5bWNGQ0QxMm85eFRQNGxWMjhMX1RrOWNKb2NUNkJpdjZwR3g1Q3lBY0RIcDk4NjNpTUNpV19sOVN4VEJPSjJ1bkZOSm9LUtIBlAFBVV95cUxQdDNtUEt5bzkwcHRVeVR4dnZqdzlJWjlvQ3JXanJQdHBBNXlwSWt2M2tqZVJCVEdHMDkxTjgxZ0NtT0pPbC10b1hHYktoMFJDUXhXbXBMYkdjS2U5R2dQNDVYNnJWWFJSRVFhT1ctSUNKZENhRURYQ3RTdXNPcjdjZFZCenN3Y1Z3QnIteDl2SllmTWJ2?oc=5",
-      "source": "Chosunbiz",
-      "published": "17 Dec 2026",
-      "summary": "Yulchon adopts legal AI platforms Legora and Harvey&nbsp;&nbsp;Chosunbiz",
+      "title": "Wachtell rolls out Legora, giving Swedish AI firm a marquee US win",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcExHbUVBM05HNEhXcmhaeUxlUjlxZENUcTQ4M2VRSEJpcWtkR3BJc2hBS1N0R0VLRTBPZnRybTlCanZYTzFwSUhaYm9jZjcxSTUwYTJkTjh3aENiT2FaeG1DTFBVWFg1ZXhBbnRLZ0g3MkN5U1ZWVlZTRFhvcHpfNmU2OGhVMDBsZVBMMDBrcjJVQmpxN1pTTUFrUWQ3S1R6?oc=5",
+      "source": "Dealroom",
+      "published": "18 Dec 2026",
+      "summary": "Wachtell rolls out Legora, giving Swedish AI firm a marquee US win&nbsp;&nbsp;Dealroom",
       "tags": [
         "Global AI Tool"
       ]
-    },
+    }
+  ],
+  "archive": [
     {
-      "title": "Clio Reaches $600M in ARR, Up 20% in Seven Months, Exceeding Harvey, Legora and Other Legal Tech Leaders",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSWVPeTkzR3RXdi1hUzVvVHpnQkF3eFlZSGRheVhGeUJ2UC1kVFdERjlZampvdzFVVVdvZnJaMkZsQ1hadWJnNjBOOU5oc0dwUVJVRkhwaXdoSlQ2ZHptN3lpTGVRMDZKNjhPaG1vbzJPOFJRbkNnZklDYlZKM3psUzhYdTgyQzlRYTNYa2hURG9laHhJTV9keWpKOXdBVEFDUlI3NUQ0bFpvY21DUmppMXhJWHREeEVDUHNfeGJYOG1IWHFhaktzcjBPOV8wQ2tUdXc?oc=5",
+      "title": "Legal Researchers Using Claude Can Now Access The Library at LexBlog for Legal Commentary and Analysis",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNYTAyT2dycFZ4YllocEs1N0dPWER0dUU3aURCNkZ3d3NPZ2lKbm1fSlRUcW5hYzNFWkt6a3h0QlYzcnpTeURZNmN1NkY1QWZEdWs4Y0VjakMxVmFnTkhFYlB5djN4NW9ZZ205X2JDT01kSHlVNVo0M1h1elczWURPZlZITmtnR3VWOXFiMWpWdV81UDhQbzlzSWJyX25oSlhRc0d2aFJEZkE5SUZEQXlNMDNfV2lGSUdxMmRZVGNVODZYWWdsdDB2ZXBVakFzX2FPb3ZJWmJn?oc=5",
       "source": "LawSites",
       "published": "16 Dec 2026",
-      "summary": "Clio Reaches $600M in ARR, Up 20% in Seven Months, Exceeding Harvey, Legora and Other Legal Tech Leaders&nbsp;&nbsp;LawSites",
-      "tags": [
-        "Global AI Tool"
-      ]
-    },
-    {
-      "title": "Meet Logan Harvey, Schreyer Institute instructional consultant and faculty coach",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaUVoZ2w3c1lQMHB3VXpPOS1RbEZjMmhHTmxIeG5iOERJU2ZHRkRJV0VPUktRVUczXzVPQnNiQ3FjRlZ6SDI3cm1NRXBFUVpUeHNyR1NPUlFWbDdzYWcwTXFNOUo3VXdsQTU2cEx0b0thWjJTU1h3bzB6OUQ2UTFuclk2OUtFRFEtOGxIMTN2SzdOekFCdmRxZ2VrOGppc0tZVXNJd2p0dGl3V1dSLUFYT0toaEowSTJlU0FKQUE1bw?oc=5",
-      "source": "The Pennsylvania State University",
-      "published": "16 Dec 2026",
-      "summary": "Meet Logan Harvey, Schreyer Institute instructional consultant and faculty coach&nbsp;&nbsp;The Pennsylvania State University",
-      "tags": [
-        "Global AI Tool"
-      ]
-    },
-    {
-      "title": "Ice Miller adopts AI tool Harvey for firmwide use",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYWl2a3pTN1ZlODMwM3FLN3g3R2h6RGZuWEFqa1ZuTC1UT20wa0twcmZnSUp5NE02U2hQZG5sZEJZWjh1V0dYQlVOcnZzVlF2NHc0WW9lLXl5VERUVGRNVGJEdDhWSm9YdTZFOXpudDNwVEZFWXpBWENwRWpBRGttejNjMlhxaG1VLXBVWW94SllYb3BhaHc?oc=5",
-      "source": "The Indiana Lawyer",
-      "published": "16 Dec 2026",
-      "summary": "Ice Miller adopts AI tool Harvey for firmwide use&nbsp;&nbsp;The Indiana Lawyer",
+      "summary": "Legal Researchers Using Claude Can Now Access The Library at LexBlog for Legal Commentary and Analysis&nbsp;&nbsp;LawSites",
       "tags": [
         "Global AI Tool"
       ]
@@ -72,17 +54,65 @@
       ]
     },
     {
-      "title": "Legal Researchers Using Claude Can Now Access The Library at LexBlog for Legal Commentary and Analysis",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNYTAyT2dycFZ4YllocEs1N0dPWER0dUU3aURCNkZ3d3NPZ2lKbm1fSlRUcW5hYzNFWkt6a3h0QlYzcnpTeURZNmN1NkY1QWZEdWs4Y0VjakMxVmFnTkhFYlB5djN4NW9ZZ205X2JDT01kSHlVNVo0M1h1elczWURPZlZITmtnR3VWOXFiMWpWdV81UDhQbzlzSWJyX25oSlhRc0d2aFJEZkE5SUZEQXlNMDNfV2lGSUdxMmRZVGNVODZYWWdsdDB2ZXBVakFzX2FPb3ZJWmJn?oc=5",
-      "source": "LawSites",
+      "title": "Ice Miller adopts AI tool Harvey for firmwide use",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYWl2a3pTN1ZlODMwM3FLN3g3R2h6RGZuWEFqa1ZuTC1UT20wa0twcmZnSUp5NE02U2hQZG5sZEJZWjh1V0dYQlVOcnZzVlF2NHc0WW9lLXl5VERUVGRNVGJEdDhWSm9YdTZFOXpudDNwVEZFWXpBWENwRWpBRGttejNjMlhxaG1VLXBVWW94SllYb3BhaHc?oc=5",
+      "source": "The Indiana Lawyer",
       "published": "16 Dec 2026",
-      "summary": "Legal Researchers Using Claude Can Now Access The Library at LexBlog for Legal Commentary and Analysis&nbsp;&nbsp;LawSites",
+      "summary": "Ice Miller adopts AI tool Harvey for firmwide use&nbsp;&nbsp;The Indiana Lawyer",
       "tags": [
         "Global AI Tool"
       ]
-    }
-  ],
-  "archive": [
+    },
+    {
+      "title": "Meet Logan Harvey, Schreyer Institute instructional consultant and faculty coach",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaUVoZ2w3c1lQMHB3VXpPOS1RbEZjMmhHTmxIeG5iOERJU2ZHRkRJV0VPUktRVUczXzVPQnNiQ3FjRlZ6SDI3cm1NRXBFUVpUeHNyR1NPUlFWbDdzYWcwTXFNOUo3VXdsQTU2cEx0b0thWjJTU1h3bzB6OUQ2UTFuclk2OUtFRFEtOGxIMTN2SzdOekFCdmRxZ2VrOGppc0tZVXNJd2p0dGl3V1dSLUFYT0toaEowSTJlU0FKQUE1bw?oc=5",
+      "source": "The Pennsylvania State University",
+      "published": "16 Dec 2026",
+      "summary": "Meet Logan Harvey, Schreyer Institute instructional consultant and faculty coach&nbsp;&nbsp;The Pennsylvania State University",
+      "tags": [
+        "Global AI Tool"
+      ]
+    },
+    {
+      "title": "Clio Reaches $600M in ARR, Up 20% in Seven Months, Exceeding Harvey, Legora and Other Legal Tech Leaders",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSWVPeTkzR3RXdi1hUzVvVHpnQkF3eFlZSGRheVhGeUJ2UC1kVFdERjlZampvdzFVVVdvZnJaMkZsQ1hadWJnNjBOOU5oc0dwUVJVRkhwaXdoSlQ2ZHptN3lpTGVRMDZKNjhPaG1vbzJPOFJRbkNnZklDYlZKM3psUzhYdTgyQzlRYTNYa2hURG9laHhJTV9keWpKOXdBVEFDUlI3NUQ0bFpvY21DUmppMXhJWHREeEVDUHNfeGJYOG1IWHFhaktzcjBPOV8wQ2tUdXc?oc=5",
+      "source": "LawSites",
+      "published": "16 Dec 2026",
+      "summary": "Clio Reaches $600M in ARR, Up 20% in Seven Months, Exceeding Harvey, Legora and Other Legal Tech Leaders&nbsp;&nbsp;LawSites",
+      "tags": [
+        "Global AI Tool"
+      ]
+    },
+    {
+      "title": "Yulchon adopts legal AI platforms Legora and Harvey",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTlpLR21WSkZBYWkxY2UybGxmMlF1RENkYXcyUlhPZlJhSHdpejZiRGt6YkVzcm5kRXM5bWNGQ0QxMm85eFRQNGxWMjhMX1RrOWNKb2NUNkJpdjZwR3g1Q3lBY0RIcDk4NjNpTUNpV19sOVN4VEJPSjJ1bkZOSm9LUtIBlAFBVV95cUxQdDNtUEt5bzkwcHRVeVR4dnZqdzlJWjlvQ3JXanJQdHBBNXlwSWt2M2tqZVJCVEdHMDkxTjgxZ0NtT0pPbC10b1hHYktoMFJDUXhXbXBMYkdjS2U5R2dQNDVYNnJWWFJSRVFhT1ctSUNKZENhRURYQ3RTdXNPcjdjZFZCenN3Y1Z3QnIteDl2SllmTWJ2?oc=5",
+      "source": "Chosunbiz",
+      "published": "17 Dec 2026",
+      "summary": "Yulchon adopts legal AI platforms Legora and Harvey&nbsp;&nbsp;Chosunbiz",
+      "tags": [
+        "Global AI Tool"
+      ]
+    },
+    {
+      "title": "Legora Teams With Yulchon to Accelerate South Korea's Legal AI Push",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE95V2ZzTk9aTXpobzFfdi1HaWJ2QlZZZElBU0tTbElSWU4zZmVYbGJkcEF3WDRaWjZQOUlFQmRiWTBkNF9WMER1R1BNSUppTl94SWc?oc=5",
+      "source": "\ub9e4\uc77c\uacbd\uc81c",
+      "published": "17 Dec 2026",
+      "summary": "Legora Teams With Yulchon to Accelerate South Korea's Legal AI Push&nbsp;&nbsp;\ub9e4\uc77c\uacbd\uc81c",
+      "tags": [
+        "Global AI Tool"
+      ]
+    },
+    {
+      "title": "AL Interview: Robert Mahari, Head of Claude for Legal",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVnRRWGs4LUtEYnZ4V21IUmdMOGF2VWhlU1RWM1Q3ZlluSVU5WGxORGdJeXJEdm0xektDNkNSUGo1YjV5SURTRk1YSzFSdG43UG5BQi1UMk5DQ2xZVGprR2tIb3ZrQlBiZXFlbWotc1p0SGFhbFNTRmJOZDQtcUtyYVRHMVhZS1VOZkR4NHowNGFEcmZxaFgyUTRhUzk?oc=5",
+      "source": "Artificial Lawyer",
+      "published": "17 Dec 2026",
+      "summary": "AL Interview: Robert Mahari, Head of Claude for Legal&nbsp;&nbsp;Artificial Lawyer",
+      "tags": [
+        "Global AI Tool"
+      ]
+    },
     {
       "title": "Ather partners with Sarvam AI to bring Community Day to Hindi-speaking audiences",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNYUwyUzNkajVsUjhrMTFGSklraXNQaFpFdWNXQXdoek1wcW9nc28zSjNpcTNrYWdGSHprMGkzemU2bmpNS1pocklUUnJ1MVJVLXVPOEM3WWlrVmlnUElhZTNCaXF2ZWF6T3JSU0p0Ri1EUzJHMzRreTlnVmhyTFhfdlRFOC1JUlBVcWlCc0VIMU1FQXBkUDZSSnIwZlJHcTBJMnZsOEU2dzZCQWJBUzFUUWVrbDlSQ1dveUktakFrQTJBeW1ubWFXbmNMN1UtZ1ZlbjFPYWJIV2JqUEJxR1hiSNIB5wFBVV95cUxPTmRrR05WZGVnaWFtc0FHZTV1cWtadTY2T1lOUEF4aU0zbmRBbWFobWRoRGp4aE0tOGJBdEVJOTU4N1NhTE1heU9sTHVDOU5uWW1ESEFtdWdrQS1NNER1NDZpeko2M2dIc0V0aHNMTXhzY2ZVNllUNDJNZzZHd3NVNmFOVHZDUURybDhfRjE2QjRhejlmb19UY2NXLWo0Yl96R1gxQkNiOFNYUmFSX284S3JrekdwYUZxM3FaVVk1ZUExRXRFMFMxSTd1Rnlad3hwU21TUUlzZ0JxZUdfRzlzSTdkNjNGYXc?oc=5",
@@ -2009,86 +2039,6 @@
       "source": "Unite.AI",
       "published": "11 Nov 2026",
       "summary": "Harvey Partners with Dj\u00f8f Forlag to Add Danish Legal Sources&nbsp;&nbsp;Unite.AI",
-      "tags": [
-        "Global AI Tool"
-      ]
-    },
-    {
-      "title": "Sashikumar Sreedharan Joins Sarvam AI as President and CBO",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNM2psT0J0aFFJeTQ1dXJCUTJ5YV9rWm15WmpXLVVWb1VhVVFzRFFkTXg2WE1RbXNfU1NOSG5jS3NkR19UOEQ2MmdtSkVPYWNUYlBWWkl5aXV0Q3ZCck42M1NmU1F6M0ZaM3RuS0VsZFg0S1RkWWxIRUtfZ21HcFUwb2REVWVKZjdNVlRxdmo0R0wyNTgt?oc=5",
-      "source": "Elets CIO",
-      "published": "9 Nov 2026",
-      "summary": "Sashikumar Sreedharan Joins Sarvam AI as President and CBO&nbsp;&nbsp;Elets CIO",
-      "tags": [
-        "India Startup"
-      ]
-    },
-    {
-      "title": "Anthropic must face lawsuit over Claude subscription marketing",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQd1ZtZzZWNUh2ejlBRmZIQ2prdlNzWnlNTFFkOFZXRWJCaXpBdzVtaUk3cDBXZG1uUXdEaEdqZHNtSWF5N2o4Ni1xdjkzVHp0azBKQTFZb0k0ZVpDYU5id2l3ZTdtNlltZVJyNUhRZjIxWDluWHd4TW5YLXhCcHNlejNyamFlZjZUbWJsaS1yb0VGZDJFQnJXZUhaNmNoUEJjM2s3TWltbFREMmNMVkdDbkNLaXNJQQ?oc=5",
-      "source": "Reuters",
-      "published": "9 Nov 2026",
-      "summary": "Anthropic must face lawsuit over Claude subscription marketing&nbsp;&nbsp;Reuters",
-      "tags": [
-        "AI Trend"
-      ]
-    },
-    {
-      "title": "Nvidia-Backed Fireworks AI Notifies Customers of Its Second Hack in Weeks",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWWdORHIwclRfVUdrbS1JaUlRbnZDcS1ibFd4clRiTWZ4Q0V6em9EYWN0anliWWpsNWhMZERtRFFvNlJITDZVQkV5Mnd5aUV6SXVjZWM4VEt5VHNCajBJeml4VkRUTVM0RFl1bUd2SDNDcXJnall3MnN5Q09ZTG4tbmxWem03OXlWbDdoVVBXSVctZFRTWTREQUFqYUI0Q3dKTFh0MVZYN00xZlhYVE83N0dIUHBveG1mTUMtQkpWUy02Zw?oc=5",
-      "source": "Bloomberg.com",
-      "published": "9 Nov 2026",
-      "summary": "Nvidia-Backed Fireworks AI Notifies Customers of Its Second Hack in Weeks&nbsp;&nbsp;Bloomberg.com",
-      "tags": [
-        "AI Trend"
-      ]
-    },
-    {
-      "title": "Take-Two 'Enhancing' Technical Defenses and Legal Activities to Combat GTA 6 AI Reverse-Engineering Threat",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPUTcyUUJVTDF1SGU5XzBydnBILXV3QjBBcFRQcXVNOXM5b0g2TGJLOUJxQVVVSXVpZThwUGFLTkRjNWFaZGFITjFkRGtZb011OGVuZlB4ZFRBdWg1ZnlnYVd3aG5Ja0tGemlEUVZrOTc1dXZ6b1lOeEZ2aVBRNmdvTWJrdjI5ZzI3aXRSd1NTX1hGcjQ4MUZfSnFhbkk1RU84MG1HN1ExM3Fza21ITjV4NHY5NE9QTndSSENhODdMNXRxLVYzRHktcW5xRXlBaXVGV2U2dG5vX1lLNTRaU0ltaktCb3NselNiNy1qUFc0ZHlDZw?oc=5",
-      "source": "IGN Pakistan",
-      "published": "9 Nov 2026",
-      "summary": "Take-Two 'Enhancing' Technical Defenses and Legal Activities to Combat GTA 6 AI Reverse-Engineering Threat&nbsp;&nbsp;IGN Pakistan",
-      "tags": [
-        "AI Trend"
-      ]
-    },
-    {
-      "title": "Google Cloud\u2019s Sashikumar Sreedharan joins Sarvam AI as President & CBO",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRldUQ3A5Rng5RmM4UzVYZmtOSTRLMUVrMWh2THMyM2lmV2JuV0t5c2VySmE0RzBwUmFZRG9hWHV2VFZFZHBDYUFpd0NONVVJLVNXOW1LWWp3dUMtajJnT2MwcXZ4djdPYTZOdVBjTGFGYVRYUXVoTDFqdDdjYUttQzhWbi1oMXViV1kxMXR1RkQ1RlVQOF9iRWZqLXRaNW5PMnM2X2xabUVaN1hVOTB2RUJVVWpsSDMyMF8zYkYtalJwRlBYS1E3d1NuT0k?oc=5",
-      "source": "Exchange4Media",
-      "published": "10 Nov 2026",
-      "summary": "Google Cloud\u2019s Sashikumar Sreedharan joins Sarvam AI as President & CBO&nbsp;&nbsp;Exchange4Media",
-      "tags": [
-        "India Startup"
-      ]
-    },
-    {
-      "title": "Sarvam AI Taps Sashikumar Sreedharan to Steer Its Business and Commercial Strategy",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQmE2WU1qRnlwUHEtT05hQW1TVUtYUWJYQk4wNm5NaTVfOGlLT3dPYkRjdmQ5QndGSnJpTGZqSHhkUmlEUzZITmJFUnNRNkFDX3IzeWZKZTdnakVqNXNQQ3hmR1piNy1BLWh0dlFFNWl4Uk5FaG4xWmZTVEVtMU1Cb1NKUFJleTB0YzBfOF9TVDhLbkNaeUdvQTdIbmlxWmlTTGdpNDJGMUZaZ19XU2pkbkNDOUluejIwX0h2WkNKVmxxcnZHR0JZWHVHRUpuVzRvaEdaaQ?oc=5",
-      "source": "IMPACT Magazine",
-      "published": "10 Nov 2026",
-      "summary": "Sarvam AI Taps Sashikumar Sreedharan to Steer Its Business and Commercial Strategy&nbsp;&nbsp;IMPACT Magazine",
-      "tags": [
-        "India Startup"
-      ]
-    },
-    {
-      "title": "Claude legal tools: Anthropic\u2019s interactive gallery",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSWRGaEQ3RlA1SnlVWEVRZWh5UjFHVjU1S21sOE9BaGFlR3NVMlhUSVFEcUxoa3VZVTc4cERSRzBnX1ZVVV9BU1ZxU09VMENhYVdMVVdiWTdLMXZwZjZDdzFhY1luTUpES0NRMWNvbTdpQVNOd0N0QzA3YjZqcmppV0ZfeTBpWkU?oc=5",
-      "source": "NeoTeo",
-      "published": "10 Nov 2026",
-      "summary": "Claude legal tools: Anthropic\u2019s interactive gallery&nbsp;&nbsp;NeoTeo",
-      "tags": [
-        "Global AI Tool"
-      ]
-    },
-    {
-      "title": "Addleshaws and Fieldfisher pick rival legal AI giants Harvey and Legora as adoption race heats up",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUmswVFJ0ZXRCYXBaZ3dMdUxNSUFnMDBPV0FobkJBNFdEVjJTZ3ZHMFJqYUhzMlRFNjFKdWQ0VWtfVnc4dGJQZVJUYkFyQXE2bktNTDdoVThpdzQydGxqbkhUU19MeHE5U2JNSUdlWkl1SThsWXdDdm5GOGZyMGZSQW8yQV9uaEdXWXBTdkY1NXdpdFVTVWxGU1NPS0p4T29LS0JfMTViVWVwd2VDSnhXc29JOXpZQXduODZsMnFMekdkZWxJMjNhRWV5VDZ3Zw?oc=5",
-      "source": "Legal Cheek",
-      "published": "10 Nov 2026",
-      "summary": "Addleshaws and Fieldfisher pick rival legal AI giants Harvey and Legora as adoption race heats up&nbsp;&nbsp;Legal Cheek",
       "tags": [
         "Global AI Tool"
       ]
