@@ -1,6 +1,58 @@
 {
-  "date": "Sunday, 27 December 2026",
+  "date": "Monday, 28 December 2026",
   "articles": [
+    {
+      "title": "Adalat AI, Nyaay AI: Indian courts have more than 50 million pending cases - can AI help?",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE02dnczQ081Zi1vOUJoVXdFZVRzTGRQWm9JNzRLc29lZG80amRBSlhhSkNKSDM5VmlmbnVKVGstaUE2M1drWm50NlViSmJlcVJZS0xlMm4wU21faE0?oc=5",
+      "source": "BBC",
+      "published": "28 Dec 2026",
+      "summary": "Adalat AI, Nyaay AI: Indian courts have more than 50 million pending cases - can AI help?&nbsp;&nbsp;BBC",
+      "tags": [
+        "India Startup"
+      ]
+    },
+    {
+      "title": "What AI Can Now Do in Law: The Example of Case Summary Videos",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLXVHZFkwNVVDeWxoTTBlaXdLR3hHTTByN3NjSWZDYlVuaWVsZUVGcXZXR3U5NlVKSk04OEhDbU52SEVVaXRWYkl5QnExZVdpT1lnUy02NUQ0cS03cFlKOUxNcXNuZ25XUEFwQWFTZlZtM09GeEk0RXBDV0x1T0dZeDl2M3BLTS1sem9iNG1vOXlvNkNQWEUzQg?oc=5",
+      "source": "Reason Magazine",
+      "published": "27 Dec 2026",
+      "summary": "What AI Can Now Do in Law: The Example of Case Summary Videos&nbsp;&nbsp;Reason Magazine",
+      "tags": [
+        "AI Trend"
+      ]
+    },
+    {
+      "title": "Sarvam AI's loss more than triples to \u20b9366 crore on a \u20b9340 crore GPU bill",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcHNMcS1nUWtzMHpwbFVaVlBjVWVkM3Z4cDVicWkwNnQxNlJzWVJqaDMxSktGcEFRZTF2Y0pyd3BVVjdvd2FGN1UyRHFKMG0yaUJJeWNmZTBpeERrcE5vMWxOVjhpbzU1NmJSeFRxRllRM2h4UGJneVB5bm5uY3QwSXZnM2pCaGZzamZta19vajUwQ0tVV1E?oc=5",
+      "source": "MLQ.ai",
+      "published": "27 Dec 2026",
+      "summary": "Sarvam AI's loss more than triples to \u20b9366 crore on a \u20b9340 crore GPU bill&nbsp;&nbsp;MLQ.ai",
+      "tags": [
+        "India Startup"
+      ]
+    },
+    {
+      "title": "Sarvam AI's FY26 Loss Widens To Rs 366 Cr On Higher GPU Costs",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObk1LdUQ2VTM1RDRtSVkzd0tpVVB6ZVhWVkxEUjB6UmRTM2ZWV2loS203Q1F0OTBPajBScWxMeVdQV0hqX2ZDcEhOMF9aT3R5U0d1TjJhZE56amlNaWV1NVg1RERnRURCWWxnSlUtYm1VaWxmNmI2NW9KVUFzSUNXaVM1WDhPc2tVN2JfWUtNVlZJbFZiLXg3SjlyeC1QWHNIVGN6bThwR3I?oc=5",
+      "source": "BW Businessworld",
+      "published": "27 Dec 2026",
+      "summary": "Sarvam AI's FY26 Loss Widens To Rs 366 Cr On Higher GPU Costs&nbsp;&nbsp;BW Businessworld",
+      "tags": [
+        "India Startup"
+      ]
+    }
+  ],
+  "archive": [
+    {
+      "title": "House Plans More Legislative Counsel Staff as AI Drafting Grows and 6,000 Copilot Licenses Roll Out \u2014 Megathread",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUERrZmtnV2REUHFvbWZrdkZ0M0RIWjNHdklmTENTSVdJLXlObk5pSjY5MVpaNFp3ZzFETkZFX0F2UDhiM2draFNUcmM3RVEwaVkzVlg0blA1ODFCOFFhWnFuTERBTXVGSl8zQ2FjTmZNdENWT0wtUEU4am1vcm44MkhaWlVaMUVoSEJFRzdRZ1BTZlJoV3REejV4T0R5dmdQZnJXcEFnbXNEaEdkNzdFelRtU19MTlViS2hRWHdsLWdlcU1kUkVCNFZxajRON0tUc3BwUzlhSkR2c1RQTkZNQk1R?oc=5",
+      "source": "Windows Forum",
+      "published": "26 Dec 2026",
+      "summary": "House Plans More Legislative Counsel Staff as AI Drafting Grows and 6,000 Copilot Licenses Roll Out \u2014 Megathread&nbsp;&nbsp;Windows Forum",
+      "tags": [
+        "AI Trend"
+      ]
+    },
     {
       "title": "Law firms embrace AI-powered shared workspaces for client collaboration",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaHJIS293eVhGbDdKUVBhd0hsd19ZdElfZWZQdFJMdmpHUUVFM0FNOElrdzdSaHFSMEt6cFVSU1huUkZVUjAtSk1tTVhseXN3QlpON05OV3ZaazBsVlhfRTZDazNCYkZfTF9keldIM2hjSFhiU3ZadXRodHF2U3d6SndpeGtFYTFQckptcEZXUHRVR19MUlpROWdvbWtXVkg3TFdkQ1JBXy10Rmw2R0hDLXVTR0EzclFCTHd0dm53Y0RhZXNpNjdHeEEzb3Y1ME1SNkEtZW1rZ1M3UW_SAeABQVVfeXFMT1JTUTZwczZ0Ym13Zk5QOUdPT3pQdUZXNjZQSmg5SmpmOGMtQkZJcmdIUm83LU1hZDJHZ0JvQlpURU9xZ3ZwSE94YzdYRWZrZjM1NnZMVlhtQV9hbU9tNjd2QzEwYUdBcHJTWDluaVotY1hSNlZfS1RHSENhX0VTaml1anpXLWNNakwwVkxZS0l6ajdwNW9TMlpOM1hTVEJIaDVGSURIbFdFUHR0d29ZclRFYXNCR0xVWFhQRzlmV3Z4UmRsT0RKTUw3ZmJJWXRvZXZfTDZKUk5OVTRKUXQzZ3A?oc=5",
@@ -11,18 +63,6 @@
         "AI Trend"
       ]
     },
-    {
-      "title": "House Plans More Legislative Counsel Staff as AI Drafting Grows and 6,000 Copilot Licenses Roll Out \u2014 Megathread",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUERrZmtnV2REUHFvbWZrdkZ0M0RIWjNHdklmTENTSVdJLXlObk5pSjY5MVpaNFp3ZzFETkZFX0F2UDhiM2draFNUcmM3RVEwaVkzVlg0blA1ODFCOFFhWnFuTERBTXVGSl8zQ2FjTmZNdENWT0wtUEU4am1vcm44MkhaWlVaMUVoSEJFRzdRZ1BTZlJoV3REejV4T0R5dmdQZnJXcEFnbXNEaEdkNzdFelRtU19MTlViS2hRWHdsLWdlcU1kUkVCNFZxajRON0tUc3BwUzlhSkR2c1RQTkZNQk1R?oc=5",
-      "source": "Windows Forum",
-      "published": "26 Dec 2026",
-      "summary": "House Plans More Legislative Counsel Staff as AI Drafting Grows and 6,000 Copilot Licenses Roll Out \u2014 Megathread&nbsp;&nbsp;Windows Forum",
-      "tags": [
-        "AI Trend"
-      ]
-    }
-  ],
-  "archive": [
     {
       "title": "Sarvam AI\u2019s FY26 loss widens to \u20b9366 crore despite six-fold jump in income",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOa1RWU2RXUWtTSDFxcWpGYzBZZXlJekFiU3JXQ3NUZ0ctZUxZc3ZEeXlzUlYxYnlDbDlTOHpXaExrTDNIZ2tYS0V5UTlnOEdYVEVmaHJGbUVoQlJ6YzJWekhobWhBb05ZSHlrdWJVa1IyaTBhNEp3RVdQR0JaekdFWkRsbXRvSEIzTkdxbHNOYVJlbjUzYWF3a3RFdFFYbWo5aUJYTmFLVjc1N1ZEeHZIVVRzSkwzcUxGWEVPSkp5elBKem5JMjJ1ZzZtUzFjYmVw0gHXAUFVX3lxTE5IX0UyLUlkSWdYMGdoYTFZYXZYVl90M0l4czQ0VmdaQlk5azZxRXNJQXh0V3lHNXdkVWhZRF9xTWZuLW44REllemhFMlBzUWNEbm5DSVlrUC0yTHlaVnVJcEVfV2txZjU5a1pjNk05WFlDWUp3RUVsS0lsaVlaajFNMWFsUVJaTWx2b2ZhSVlVQlF3T3E4YnpwNVNHT3N4dXZQQjdwbm82ay1hczRoenQ4TFlwODJHYUU3VmZYVllXS1E4RWNuY1EyajNlY3JzY2Uzb2xvdTZB?oc=5",
@@ -2008,26 +2048,6 @@
       "source": "The Hoya",
       "published": "13 Nov 2026",
       "summary": "GU Law Grants Students Access to Harvey&nbsp;&nbsp;The Hoya",
-      "tags": [
-        "Global AI Tool"
-      ]
-    },
-    {
-      "title": "Legaltech Rundown: Litera Introduces Plug-ins for Microsoft Copilot for Legal, Thomson Reuters Partners With Cube and More",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQSXBuRWRWS0hzakJxOWtmNUhkbVRQN1FhMnM0TENCLU5ZRUltQ1lMYUVpVU5pa1JUTkdnaFhFMEZlSTBGU1NLdXYwa1JWbVZTZXRadk4xMDJqdFZnVUJGN3R1ZzJXSlUxb2lldnFQWUpaZjZMYlZrUEw2R1U1UWNOTjJDUWVPcjB2dkpyeXZLVGJXZEowY1ZJVWYxWDlWRGdfZThsMEtJb21iWTAwdVdBU3RLelFuM05ReGNfUWh0UG9rbm01M0MtWVhLSThjRGYzWGlsaWtKMk44elluYktUeGt4dG0zbGRNQzFqM244UXZFaVU0U3NIeg?oc=5",
-      "source": "Law.com",
-      "published": "13 Nov 2026",
-      "summary": "Legaltech Rundown: Litera Introduces Plug-ins for Microsoft Copilot for Legal, Thomson Reuters Partners With Cube and More&nbsp;&nbsp;Law.com",
-      "tags": [
-        "Global AI Tool"
-      ]
-    },
-    {
-      "title": "Addleshaw Goddard partners with Harvey on AI",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1KdGQ0Z2ZRTFZ6M2V3MnhqZlkyNUMxd29hZWNSSFA5Y1AyZ0VIcGFsY21IRHFfTGNYVWwxTmFBNU5tZHdmSmdXeEVYMjkwckU0S2phS3NmekJDaDM5QU9sV01BX2Y0ZUVfd2JIeHpDOUJpc1pHMkZleFdUOA?oc=5",
-      "source": "Iberian Lawyer",
-      "published": "12 Nov 2026",
-      "summary": "Addleshaw Goddard partners with Harvey on AI&nbsp;&nbsp;Iberian Lawyer",
       "tags": [
         "Global AI Tool"
       ]
