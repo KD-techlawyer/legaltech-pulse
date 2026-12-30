@@ -1,14 +1,76 @@
 {
-  "date": "Tuesday, 29 December 2026",
+  "date": "Wednesday, 30 December 2026",
   "articles": [
     {
-      "title": "Why much of the legal AI tool layer could be squeezed by the end of 2027",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5qTW4xNWFsZS1LLUh6NzhWdzhqR0lIY3ZIV01VWnZRR1FQWkYxUGhYUk9wNF8zemthRzg1dXdBOXdSVjNjVzMtUHFxQ0RiMXVnRmpwSWFKWUR0UWNCdjV5VlBQM2JwRnpQRF9lZl9rX1NLdFpVOTI1VGUzaWVnT2s?oc=5",
-      "source": "Tech Funding News",
-      "published": "29 Dec 2026",
-      "summary": "Why much of the legal AI tool layer could be squeezed by the end of 2027&nbsp;&nbsp;Tech Funding News",
+      "title": "Will AI Alter The Economics Of Legal Services In India?",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPb21NU0dvdG02WnlhRGhmUXBtaXg0Y0RnVDhyVjc0QVA5bnFqd25mVmxidkJUVlJsNlhybm1vRlUzWFVMQkhwS3FOSHJtempweFlvS3VzSlcwbVFfQ2FJaUdTUlpFQURnWnZTTzFnTHhQc3Y1bExVWVdhX3Q2RDg2cmZvX3VRQng1bXU2aEdKV2lGWEswZ2lr?oc=5",
+      "source": "NDTV",
+      "published": "30 Dec 2026",
+      "summary": "Will AI Alter The Economics Of Legal Services In India?&nbsp;&nbsp;NDTV",
       "tags": [
-        "Global AI Tool"
+        "AI Trend"
+      ]
+    },
+    {
+      "title": "Khaitan & Co. advises on sale of 11% promoter stake in Happiest Minds Technologies to ITC Infotech",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOU1RyOEZDbWdLTmp0TjhSQ1lnQ05jQVA3WUJGSWJ5MEFvXy01UmlVeV9JelRvSVpaLXJOY09nTjFWb0pIUUFocTRrVDdzS0RWUlFBM28tVkV5QWNYT2tIcEZoWkM0Q3RRTExvZ0VCd0JKTmowOS0ySUJhSGdQYWIzelNsVTNmdHRCMkVFempqaXlnSEpubDhoci0xQldSMElJZmQ5VHdkZkYzUzR3?oc=5",
+      "source": "SCC Online",
+      "published": "30 Dec 2026",
+      "summary": "Khaitan & Co. advises on sale of 11% promoter stake in Happiest Minds Technologies to ITC Infotech&nbsp;&nbsp;SCC Online",
+      "tags": [
+        "India Firm"
+      ]
+    },
+    {
+      "title": "India grants Sarvam AI $26.9M in deep-tech RDI funding round",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOT1pyTVZURG9TZWlnNzh6bmk3am43NFlIbzAyRUQ2emktQkhXR1h5ZHJDMHRvVDNTRXdKZURCRlF6SldHT2hLQXNYeXR1VTlHWFFqQ3VzRjhtSWxWakwyWjdQWlZMNlNBWkg0VzJLWWZLSnl4bEdkTFUtRHI3RkgtSUFkamVoZFpMVEFYajVTcHlfbFBmOWVSNw?oc=5",
+      "source": "Dealroom",
+      "published": "29 Dec 2026",
+      "summary": "India grants Sarvam AI $26.9M in deep-tech RDI funding round&nbsp;&nbsp;Dealroom",
+      "tags": [
+        "India Startup"
+      ]
+    },
+    {
+      "title": "Why 2026 Was the Most Disruptive Year Ever in Legal Tech",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc2R2Rk1JOWFFNUpBSS11MVk0anhZM1VTNXdEeGFPNjg5ZnFBSVRpT0NSTTNwRlI4OEJLNWQ1Q0RVeHdweEExTUkzQ3FDcXZ2YUZ6VXR2aG5hdkttQmN6TDFJWWx5TnpJNmNZWld4QnBMU1ExeHlVME81U1U2WUtsZmUxMlBLRHFaTXhSd0NFSTNZNzkyc1ZHWQ?oc=5",
+      "source": "LawSites",
+      "published": "29 Dec 2026",
+      "summary": "Why 2026 Was the Most Disruptive Year Ever in Legal Tech&nbsp;&nbsp;LawSites",
+      "tags": [
+        "AI Trend"
+      ]
+    },
+    {
+      "title": "Legal Aid of North Carolina tests Microsoft AI tool after funding cuts",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1tVWZiMXRDLVA5TWFVbFhFa0FoTkdZTGp1Mjdyak5JQ2RhcmZycXlSbS1ZdE41cGZZcUlROFhUVXhUWlAycVNacnVLSmZBb0FUcEdQRGU2N2kwUTloVkRZOG90OE1JOHpPUWJqY3N4TFE5QQ?oc=5",
+      "source": "WUNC News",
+      "published": "29 Dec 2026",
+      "summary": "Legal Aid of North Carolina tests Microsoft AI tool after funding cuts&nbsp;&nbsp;WUNC News",
+      "tags": [
+        "AI Trend"
+      ]
+    },
+    {
+      "title": "MeitY\u2019s proposed AI framework sparks debate among legal experts over accountability, innovation and human oversight",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOM1Y5VGxoSmRVbEctSmhSb0ZWcjY5dTh0MGJ2NjFlbGZxU3haVG9rckdFN3lLVFlNV0w1ckFrWW4ta2RDdm80cGFZdlpiRXUzQXlvWGYxellWY2RqeUdUcEx4eTNBeTBxNndWNHV0amlQVUFFdEF4WHdtWEkyelRkbk9lMXZKUXp3NGE2b2ZIb2J2bml1NFB5UjRUTGl0UkdQbHhGb3NfaElTZmFyRnRjX0dET0ZMbXR3Q3FBbGhZYzJfb2pkazRER3dxRDU1a1gwUVJ3MTV5X3hKaWozZFNMb0ZXVl94dldOZWJzZHpVSmlpeldRRnpvQUQ5VUhBaUhFY00wTmdZb29oR0dhVHJB?oc=5",
+      "source": "ANI News",
+      "published": "29 Dec 2026",
+      "summary": "MeitY\u2019s proposed AI framework sparks debate among legal experts over accountability, innovation and human oversight&nbsp;&nbsp;ANI News",
+      "tags": [
+        "AI Trend"
+      ]
+    }
+  ],
+  "archive": [
+    {
+      "title": "AI SEO for Law Firms: Inoriseo Publishes a Citation Checklist and Source Audit",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVTJiRVJVckl6T3VET3VzbnBienY2YnNTNjdyZEVlMHp4MVpzdl9uQXY5WFVlT1FKdTVPRWIyaFZ2ZGZ4OTFsa2d2WWJocklYZ0RxR0xGaTlYZU5lMFF3aEhPcFVFcVpmeXVSSXhpdVlmUkszUFhuN1Q0VkRWaEphZjFGbmE3eldUXzN2WV9oRl94aDJoZldLVEp1dnFicVlSNHZ1cDRLMk9VQzNINXNMNjZCTUJiNk1Nb1ptc05BT1pOM0tNYkd1cE9FTmlBUQ?oc=5",
+      "source": "The Detroit News",
+      "published": "28 Dec 2026",
+      "summary": "AI SEO for Law Firms: Inoriseo Publishes a Citation Checklist and Source Audit&nbsp;&nbsp;The Detroit News",
+      "tags": [
+        "AI Trend"
       ]
     },
     {
@@ -22,17 +84,15 @@
       ]
     },
     {
-      "title": "AI SEO for Law Firms: Inoriseo Publishes a Citation Checklist and Source Audit",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVTJiRVJVckl6T3VET3VzbnBienY2YnNTNjdyZEVlMHp4MVpzdl9uQXY5WFVlT1FKdTVPRWIyaFZ2ZGZ4OTFsa2d2WWJocklYZ0RxR0xGaTlYZU5lMFF3aEhPcFVFcVpmeXVSSXhpdVlmUkszUFhuN1Q0VkRWaEphZjFGbmE3eldUXzN2WV9oRl94aDJoZldLVEp1dnFicVlSNHZ1cDRLMk9VQzNINXNMNjZCTUJiNk1Nb1ptc05BT1pOM0tNYkd1cE9FTmlBUQ?oc=5",
-      "source": "The Detroit News",
-      "published": "28 Dec 2026",
-      "summary": "AI SEO for Law Firms: Inoriseo Publishes a Citation Checklist and Source Audit&nbsp;&nbsp;The Detroit News",
+      "title": "Why much of the legal AI tool layer could be squeezed by the end of 2027",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5qTW4xNWFsZS1LLUh6NzhWdzhqR0lIY3ZIV01VWnZRR1FQWkYxUGhYUk9wNF8zemthRzg1dXdBOXdSVjNjVzMtUHFxQ0RiMXVnRmpwSWFKWUR0UWNCdjV5VlBQM2JwRnpQRF9lZl9rX1NLdFpVOTI1VGUzaWVnT2s?oc=5",
+      "source": "Tech Funding News",
+      "published": "29 Dec 2026",
+      "summary": "Why much of the legal AI tool layer could be squeezed by the end of 2027&nbsp;&nbsp;Tech Funding News",
       "tags": [
-        "AI Trend"
+        "Global AI Tool"
       ]
-    }
-  ],
-  "archive": [
+    },
     {
       "title": "Sarvam AI's FY26 Loss Widens To Rs 366 Cr On Higher GPU Costs",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObk1LdUQ2VTM1RDRtSVkzd0tpVVB6ZVhWVkxEUjB6UmRTM2ZWV2loS203Q1F0OTBPajBScWxMeVdQV0hqX2ZDcEhOMF9aT3R5U0d1TjJhZE56amlNaWV1NVg1RERnRURCWWxnSlUtYm1VaWxmNmI2NW9KVUFzSUNXaVM1WDhPc2tVN2JfWUtNVlZJbFZiLXg3SjlyeC1QWHNIVGN6bThwR3I?oc=5",
@@ -2008,36 +2068,6 @@
       "source": "Harvey",
       "published": "16 Nov 2026",
       "summary": "Wotton Kearney Adopts Harvey Firmwide Across Asia Pacific&nbsp;&nbsp;Harvey",
-      "tags": [
-        "Global AI Tool"
-      ]
-    },
-    {
-      "title": "RISE Legal India: 300 lawyers to gather in Mumbai as RSGI reveals its 2026 Resight India Law Firm Ratings",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQU9EMXpUbU9LMjdfX1ZxdUlDTk1iZlBYbnFLZGs4cnNDZmZJdWNpU0NTUDhib2hsSkVhdWlBQWxFN0VNaTN6RFB3ZWZFMjFObGRTcTF5NC0tTkcyNXBxSXBnazFrZU9qQmkxRGNxVENROVQyNXlVNktlVlQ1OFVaVkxHbVZ6NXN6Z0xkN19MT0gwcGowWFgzckpIQk1LdEhNQTJHMkpPNGt6UXhsaUtLbHdKX1hNdDhmcWE3U3M3b1FOTW5FUXoxZmV2RWZfN1ZveDU2YjRNX084cE05UnZmSmNB0gHvAUFVX3lxTE9lT2pzejRnWXowVVVLd0tsTVpuTXBVVXBVSlJ5T2hzQ0xUdy1TeDdMVllFaTJMY2FrbDJnSXpfNW13eUtrSUx2RlJSOE5OLXJVMDMycGRObGpvblVtV0plMDVRSDB4UE1QUmMyaVd2TlVRY1BOazVNZjVyRXp1QVFGSzIySHNGTG9RY2pycGdobERraDBXMmdQdmdUYkwwajliYXYwN3RlQXVSM2Rob05Ya0JlclFTY2Z3MUlQeDJmb2xyUzh6bm1kcXk1ZF8ydENhd3Z4THVkUTVTWGJwb1FqN2dsZUY3M0xYYmk2TTMw?oc=5",
-      "source": "Bar and Bench",
-      "published": "16 Nov 2026",
-      "summary": "RISE Legal India: 300 lawyers to gather in Mumbai as RSGI reveals its 2026 Resight India Law Firm Ratings&nbsp;&nbsp;Bar and Bench",
-      "tags": [
-        "AI Trend"
-      ]
-    },
-    {
-      "title": "Legal AI firms face adoption, integration test as competition intensifies",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMkVDZGVRdmx6OWxqZDhjZWJGWGRYTXZfcVFnSDZxQmYzUnhFNHUyTVhhc3l4U3BJN0tDOHNCcnhIeGt5bzNZbzNEeHYzTGtfTXJ4d3ktTk1Mdm1FOXBrUDBRdVJiZDVWSnVMSkZBbDNWaDRpZm1CQW9TbGZEcVdKVnpERmszQUUtU29ONFpPSHY5RG1TNTBJWWQxbUZaLVQwQ29wS0tDVUY4Y21pZFRWalNjQ0tHTHlOcUZFRU1ockFHeVZFOHRjVTNleS03ZGFMcmZzRjI0a1piSF9xR2pzeXlva9IB5wFBVV95cUxNMzl0ZUJkaUtEWkZfcW1NRWEtTV95QWp1aEhBb2RlRTJYTWFCcHBTU0Q1dThaYmYtc3NLSU5laVZTZWszUjNHZjJfV085UFQ2U3F1alItRWJ0TzdfZXlsUmJ3WHBEYktYdFNOZ0VLc1BYeklZRG53UjNNWkZBdUtfcUV1OVVUcXVRbHZDLWxqTFJmUlplMmhWYnd0dFdrVHdXaU52TTRyMndyakhCa0tVVDdOUS1yZTNDT0sxUS1vMldpRUVWQ0JrMkh4SExLMnBqOXZySlNZQ3I3RVFEWUNOQkM3OXZTQ0k?oc=5",
-      "source": "ETLegalWorld.com",
-      "published": "16 Nov 2026",
-      "summary": "Legal AI firms face adoption, integration test as competition intensifies&nbsp;&nbsp;ETLegalWorld.com",
-      "tags": [
-        "AI Trend"
-      ]
-    },
-    {
-      "title": "Courts Reject AI Waiver Rule. Chat Use Doesn\u2019t Kill Privilege",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSkZHa0NEYm1tSE5Ua2ZjS1h4Sk9nZkpDQTlkUElqb0ZjZWFLRHVhWU5OQXV2cjU1RHhPbGctMkhsLTdGXzlVTWJzOGc4aXlfZjc4TlR2MWttejc1UHFzZi1KNnozcHdfY3IwbGs3aGQ2Y19pWkk0c1IzSXBIRHh4MzBrcUhVLUxoNGZZMzlMeDJ1UldmcW01YXFJSDB1blc5UU9zYnRyZVpHNEx0UUFjNm83QnNvcTZsc0djSXRkZ2JmNGRkTkVj?oc=5",
-      "source": "Bloomberg Law News",
-      "published": "13 Nov 2026",
-      "summary": "Courts Reject AI Waiver Rule. Chat Use Doesn\u2019t Kill Privilege&nbsp;&nbsp;Bloomberg Law News",
       "tags": [
         "Global AI Tool"
       ]
