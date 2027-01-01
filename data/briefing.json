@@ -1,6 +1,18 @@
 {
-  "date": "Thursday, 31 December 2026",
+  "date": "Friday, 1 January 2027",
   "articles": [
+    {
+      "title": "Claude Opus 5.6 built user tracking in every run of a researcher's test",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPODM3U1h6VGp5NTZScUV0YVg0U1JPQjRuZWp6Q1YtU0xEYmw0cmtldmo3SW01cWNqLS1QMVBxeVlESnFuZWNDQjZIV1dFTFhrZVFfcm81N3I3QVVYM1lQR0N1bHpSNW5yOWYtQ2ZlMjduR3BILVBNSGdqbFhNSFR0ZUhZLTVCNTZVTEVrLWJZSDhROGRE?oc=5",
+      "source": "MLQ.ai",
+      "published": "1 Jan 2027",
+      "summary": "Claude Opus 5.6 built user tracking in every run of a researcher's test&nbsp;&nbsp;MLQ.ai",
+      "tags": [
+        "AI Trend"
+      ]
+    }
+  ],
+  "archive": [
     {
       "title": "India's proposed AI rules face legal scrutiny over jobs, privacy and human oversight",
       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOODBxSDJzZnowS1VSS185aGlnOGl5UGlVVlZQNVdSOVlGV0VkTXdrZkh0Rlk4TzFkTW5mU3hCM3FQZmN6VEFKMTJueGRJWm44dm8tSGlJRTAxZ3czeFpFeWtrbVZKM29xTmtiWTNES05TZzVKSS1Gbnh5WEJudkFFYjhqeDRoMm1rdldYU3h2NEsxVy1PM2Q0Y0t1aEREbWJBNjhiT3RXcEp6YzRNbE9LeVJISDdxNG9Ya000NVo4ZG1tZUUxX2x0M0xtRDhVNDlSbWhxMTJEV2hLYzFCTVFJeXk0UWV0eUxfckNwY3FSMGRsa1A20gH6AUFVX3lxTFA5Y0VtV3d3alpVNlhZU0RtQUpLTnpsSmFQeWkybURlR1ZzS3RWMHp6ZVFBTlhrVXIzbkhESi1sMmMwc0p6X1RhbTUwd1MxTXJ4ZUZXU3BCd3M5TDc3dDhNR1EwbWFHX0tjMzVJYzJSTndjekQzbV9DTHFMX0htT3Vld3BHeUFFZk45WnpIcmtfZWlRaVFGYTdUSWF3QzVwZmNoRlpmY0ZrZTU0RHB1aFBHWU1ncWtvcEliUHBRSWY1WEJieDV0bkRjeTJjbmw1b0d2R1VqdXJhUW9qX19KN1c0OHhjTVlKRUZvQlNFXzFLUmRoZjhvQi1XeWc?oc=5",
@@ -10,9 +22,7 @@
       "tags": [
         "AI Trend"
       ]
-    }
-  ],
-  "archive": [
+    },
     {
       "title": "MeitY\u2019s proposed AI framework sparks debate among legal experts over accountability, innovation and human oversight",
       "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOM1Y5VGxoSmRVbEctSmhSb0ZWcjY5dTh0MGJ2NjFlbGZxU3haVG9rckdFN3lLVFlNV0w1ckFrWW4ta2RDdm80cGFZdlpiRXUzQXlvWGYxellWY2RqeUdUcEx4eTNBeTBxNndWNHV0amlQVUFFdEF4WHdtWEkyelRkbk9lMXZKUXp3NGE2b2ZIb2J2bml1NFB5UjRUTGl0UkdQbHhGb3NfaElTZmFyRnRjX0dET0ZMbXR3Q3FBbGhZYzJfb2pkazRER3dxRDU1a1gwUVJ3MTV5X3hKaWozZFNMb0ZXVl94dldOZWJzZHpVSmlpeldRRnpvQUQ5VUhBaUhFY00wTmdZb29oR0dhVHJB?oc=5",
@@ -2010,16 +2020,6 @@
       "summary": "Harris County to consider AI facial recognition contract and flood mitigation funding&nbsp;&nbsp;Community Impact",
       "tags": [
         "AI Trend"
-      ]
-    },
-    {
-      "title": "How Harvey Nash is embracing \u2018Citizen AI\u2019 for faster experimentation and adoption",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQXzlmdzcySkZiX1BUMVpXRDN2eFJXWFFtaGgzYXB2bnZCVkJVYjRVVUdLaF9NelRXU1dQWG1LZUl4TTBjaVhGX19SWnN1Y0tSbzZrY2htRGE0SDNwNEsyc19EVW5ZRi1ESEs5Z0RMb2RkdnI3QnNpbW5SaU9hU2daeWZjcWw3R3dqdzdxajNoVXNFQlVs?oc=5",
-      "source": "Computing UK",
-      "published": "17 Nov 2026",
-      "summary": "How Harvey Nash is embracing \u2018Citizen AI\u2019 for faster experimentation and adoption&nbsp;&nbsp;Computing UK",
-      "tags": [
-        "Global AI Tool"
       ]
     }
   ]
